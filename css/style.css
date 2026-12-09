@@ -1,0 +1,148 @@
+/*
+  Rohtas Fort theme colours:
+  Sandstone #A85D3B | Deep brown #3B2922 | Warm cream #F7F0E5
+*/
+* { box-sizing: border-box; } /* universal reset */
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.65;
+  background: #F7F0E5;
+  color: #30251F;
+}
+h1, h2, h3 { font-family: "Trebuchet MS", Arial, sans-serif; }
+h1 { font-size: 2.55rem; line-height: 1.15; margin: 0.4rem 0; }
+h2 { font-size: 1.55rem; color: #713D2B; margin-top: 1.6rem; }
+h3 { font-size: 1.18rem; color: #4B3025; letter-spacing: .03em; }
+p { margin: .65rem 0 1rem; }
+header { background: #3B2922; color: #fffaf3; }
+.header-inner {
+  max-width: 1180px; /* px unit */
+  width: 92%;
+  margin: 0 auto;
+  padding: 1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.brand { font: bold 1.15rem "Trebuchet MS", Arial, sans-serif; letter-spacing: .13em; margin: 0; }
+.brand span { color: #E2B88D; }
+nav { display: flex; flex-wrap: wrap; gap: 1.1rem; }
+header nav a { color: #fffaf3; text-decoration: none; font-weight: bold; padding: .35rem .2rem; }
+header nav a:hover, header nav a[aria-current="page"] { color: #F0C99D; border-bottom: 2px solid #F0C99D; }
+.page-wrap {
+  max-width: 1180px;
+  width: 92%; /* percent unit */
+  margin: 0 auto;
+  padding: 2rem 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+main { flex: 3; min-width: 0; }
+aside {
+  flex: 1;
+  min-width: 220px;
+  background: #EFE1CF;
+  border: 1px solid #D6B99C;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-top: 3.8rem;
+}
+#page-title { color: #713D2B; letter-spacing: .04em; }
+.eyebrow { color: #8A624B; text-transform: uppercase; font: bold .78rem "Trebuchet MS", Arial, sans-serif; letter-spacing: .12em; }
+.hero { margin: 1.2rem 0 1.8rem; }
+.hero img { width: 100%; max-height: 430px; object-fit: cover; border-radius: 14px; }
+figcaption { color: #725C4D; font-size: .9rem; font-style: italic; padding-top: .35rem; }
+.card {
+  padding: 1rem;
+  border: 1px solid #D8C2AC;
+  border-radius: 12px;
+  margin: 1.2rem 0;
+  background: #FFFCF7;
+  box-shadow: 0 4px 12px rgba(59, 41, 34, .12);
+}
+.card img { width: 100%; max-height: 320px; object-fit: cover; border-radius: 9px; }
+aside dt { font-weight: bold; color: #713D2B; margin-top: .7rem; }
+aside dd { margin-left: 0; }
+.student-card { border-top: 1px solid #CBA98A; margin-top: 1.2rem; padding-top: .8rem; }
+.student-card p { margin: .25rem 0; }
+a { color: #85442F; }
+a:hover { color: #BD653B; }
+.text-link { font-weight: bold; }
+.button-link, button {
+  display: inline-block;
+  background: #8C4B34;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+  padding: .7rem 1.1rem;
+  text-decoration: none;
+  font: bold 1rem "Trebuchet MS", Arial, sans-serif;
+  cursor: pointer;
+}
+.button-link:hover, button:hover { background: #603324; color: white; }
+section { margin: 1.7rem 0; }
+ol li, ul li { margin: .35rem 0; }
+details { background: #FFFCF7; border: 1px solid #DDC8B2; border-radius: 8px; padding: .8rem 1rem; margin: .65rem 0; }
+summary { cursor: pointer; font-weight: bold; color: #713D2B; }
+.note { background: #F0E1CF; border-left: 4px solid #A85D3B; padding: .8rem 1rem; }
+.small { font-size: .88rem; color: #6D5B50; }
+.back-top { text-align: right; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; background: #FFFCF7; }
+caption { caption-side: top; text-align: left; font-weight: bold; color: #713D2B; padding: .55rem 0; }
+th, td { border: 1px solid #CDB69F; padding: .65rem; text-align: left; }
+thead th { background: #713D2B; color: #fffaf3; }
+tbody tr:nth-child(even) { background: #F1E4D5; }
+tfoot { font-weight: bold; background: #E6D1BA; }
+.table-photo { width: 100%; max-height: 240px; object-fit: cover; border-radius: 10px; }
+.plain-list { padding-left: 1.2rem; }
+form { background: #FFFCF7; border: 1px solid #D8C2AC; border-radius: 12px; padding: 1.2rem; }
+fieldset { border: 1px solid #D5B99F; border-radius: 9px; padding: 1rem; margin: 0 0 1.2rem; }
+legend { font: bold 1.1rem "Trebuchet MS", Arial, sans-serif; color: #713D2B; padding: 0 .4rem; }
+form label { display: block; font-weight: bold; margin: .7rem 0 .25rem; }
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]), select, textarea {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  padding: .7rem;
+  border: 1px solid #BFA58D;
+  border-radius: 7px;
+  background: white;
+  font: inherit;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid #C98555; border-color: #A85D3B; }
+.form-question { font-weight: bold; margin: .9rem 0 .25rem; }
+.choice { display: flex; align-items: center; gap: .55rem; margin: .35rem 0; }
+.choice label { display: inline; margin: 0; font-weight: normal; }
+.choice input { accent-color: #8C4B34; }
+input[type="range"] { width: 100%; max-width: 560px; accent-color: #8C4B34; }
+.agreement { margin-top: 1rem; }
+.form-buttons { display: flex; gap: .8rem; }
+button.secondary { background: #6D625A; }
+footer { background: #3B2922; color: #F8EEE3; text-align: center; padding: 1.4rem 4%; font-size: .9rem; }
+footer a { color: #F0C99D; }
+footer p { margin: .25rem 0; }
+address { font-style: normal; }
+/* em unit example: small decorative spacing in the content */
+.eyebrow { margin-bottom: 1.2em; }
+
+/* Specificity proof: the ID selector wins over class and element selectors. */
+p { color: #514238; }
+.notice { color: #9B5A35; }
+#specificity-demo { color: #713D2B; }
+
+/* Mobile layout: stack content and navigation on narrow screens. */
+@media (max-width: 700px) {
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  nav { flex-direction: column; gap: .25rem; }
+  .page-wrap { flex-direction: column; }
+  main, aside { width: 100%; }
+  aside { margin-top: 0; }
+  h1 { font-size: 2rem; }
+  table { font-size: .88rem; }
+  th, td { padding: .45rem; }
+}

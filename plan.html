@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | Rohtas Fort</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<header><div class="header-inner">
+  <p class="brand">EXPLORE <span>PAKISTAN</span></p>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="visit.html">Visitor Guide</a><a href="plan.html" aria-current="page">Plan Your Trip</a></nav>
+</div></header>
+<div class="page-wrap">
+<main>
+  <h1 id="page-title">Plan Your Rohtas Fort Trip</h1>
+  <p class="eyebrow">Share your travel preferences with this sample planning form</p>
+  <figure class="hero compact-hero">
+    <img src="images/royal-arches.jpg" alt="Arched historic building inside Rohtas Fort">
+    <figcaption>Build a simple plan before setting off for this historic site.</figcaption>
+  </figure>
+  <form action="plan.html" method="get">
+    <fieldset>
+      <legend>Traveller Details</legend>
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autofocus>
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+      <label for="mobile">Mobile number</label>
+      <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="Enter an 11-digit Pakistani mobile number beginning with 03" placeholder="03XXXXXXXXX" required>
+
+      <label for="city">Departure city</label>
+      <input type="text" id="city" name="city" list="cities" placeholder="Choose or type a city">
+      <datalist id="cities">
+        <option value="Jhelum"><option value="Dina"><option value="Kharian"><option value="Islamabad"><option value="Lahore"><option value="Rawalpindi">
+      </datalist>
+
+      <label for="travellers">Number of travellers</label>
+      <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+
+      <label for="arrival-date">Arrival date</label>
+      <input type="date" id="arrival-date" name="arrival-date" min="2026-12-09" required>
+
+      <label for="arrival-time">Arrival time</label>
+      <input type="time" id="arrival-time" name="arrival-time">
+    </fieldset>
+
+    <fieldset>
+      <legend>Trip Preferences</legend>
+      <p class="form-question">Trip type</p>
+      <div class="choice"><input type="radio" id="solo" name="trip-type" value="Solo" checked><label for="solo">Solo</label></div>
+      <div class="choice"><input type="radio" id="family" name="trip-type" value="Family"><label for="family">Family</label></div>
+      <div class="choice"><input type="radio" id="friends" name="trip-type" value="Friends"><label for="friends">Friends</label></div>
+
+      <label for="transport">Transport</label>
+      <select id="transport" name="transport">
+        <optgroup label="By road">
+          <option value="Car" selected>Car</option><option value="Bus">Bus</option><option value="Van">Van</option>
+        </optgroup>
+        <optgroup label="By rail or air">
+          <option value="Train">Train plus local transport</option><option value="Flight">Flight plus road transport</option>
+        </optgroup>
+      </select>
+
+      <p class="form-question">Activities</p>
+      <div class="choice"><input type="checkbox" id="photography" name="activities" value="Photography"><label for="photography">Photography</label></div>
+      <div class="choice"><input type="checkbox" id="history" name="activities" value="History walk"><label for="history">History walk</label></div>
+      <div class="choice"><input type="checkbox" id="architecture" name="activities" value="Architecture"><label for="architecture">Explore architecture</label></div>
+      <div class="choice"><input type="checkbox" id="food" name="activities" value="Local food"><label for="food">Try local food</label></div>
+
+      <label for="budget">Budget per person: PKR <output id="budget-value">30000</output></label>
+      <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000" oninput="document.getElementById('budget-value').value=this.value">
+
+      <label for="requests">Special requests</label>
+      <textarea id="requests" name="requests" rows="5" cols="35" maxlength="250" placeholder="Write any additional details (up to 250 characters)"></textarea>
+
+      <div class="choice agreement"><input type="checkbox" id="agreement" name="agreement" value="yes" required><label for="agreement">I agree to be contacted about this trip plan.</label></div>
+    </fieldset>
+    <div class="form-buttons"><button type="submit">Send Plan</button><button type="reset" class="secondary">Clear</button></div>
+  </form>
+  <p class="note">This is a classroom demonstration form. It uses GET so submitted values appear in the address bar; do not enter private information into a public demonstration.</p>
+  <p class="back-top"><a href="#top">↑ Back to top</a></p>
+</main>
+<aside>
+  <h2>Trip Reminder</h2>
+  <p>Rohtas Fort is a large heritage site. Plan for walking, check local access information and leave enough time to return before dark.</p>
+  <div class="student-card"><h3>Student Details</h3><p><strong>Ibqar Jameel</strong></p><p>Roll No. 2630137</p><p>BSAI · 1st Semester</p><p>Air University, Kharian Campus</p></div>
+  <a class="button-link" href="visit.html">Check visitor guide</a>
+</aside>
+</div>
+<footer><address>Student project by Ibqar Jameel · <a href="mailto:ibqar.jameel@example.com">Email the student</a></address><p>Image credits: student-supplied photographs.</p><p>© 2026 Explore Pakistan – Rohtas Fort Student Travel Guide.</p></footer>
+</body>
+</html>
